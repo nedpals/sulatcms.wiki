@@ -1,4 +1,6 @@
 SulatCMS's plugin system allows you to extend the functionality of the application. Below are the API's used to power and make the plugins work.
+
+This is just the initial implementation of the plugin system API. The functions may change, renamed, or added before the initial stable release.
 ***
 ## `activatePlugin(name = String)`
 - Activates a deactivated plugin.
